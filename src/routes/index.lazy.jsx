@@ -18,6 +18,9 @@ function Index() {
         <li>
           <Link to="/past">Past orders</Link>
         </li>
+        <li>
+          <Link to="/contact">Write us</Link>
+        </li>
       </ul>
     </div>
   );
